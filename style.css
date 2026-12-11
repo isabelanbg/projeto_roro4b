@@ -11,6 +11,7 @@ body{
     width: 100%;
     height: 100%;
     background-color: black;
+    transition: .5s;
 }
 
 /* NAVBAR */
@@ -20,7 +21,7 @@ body{
     justify-content: space-between;
     position: sticky;
     top: 0;
-    background-color: black;
+    background-color: rgb(0, 0, 0);
     max-width: 100%;
     max-height: 17%;
     border-bottom: 0.3vh solid white;
@@ -221,4 +222,69 @@ header{
     text-align: center;
     font-size: 1.8vh;
     padding: 0.2vh;
+}
+
+/* MUDAR TEMA */
+.tema{
+    position: relative;
+    top: 190px;
+    margin-left: 10px;
+}
+.trilho{
+    width: 55px;
+    height: 30px;
+    background-color: rgb(65, 61, 61);
+    border-radius: 30px;
+    position: relative;
+    cursor: pointer;
+    left: auto;
+    top: 200px;
+    margin-left: 10px;
+}
+
+.trilho .indicador{
+    width: 30px;
+    height: 30px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 50px;
+    transform: scale(.8);
+    position: absolute;
+    left: 0;
+    transition: .5s;
+}
+
+.trilho.dark{
+    background-color: rgb(176, 176, 176);
+}
+
+.trilho.dark .indicador{
+    left: 22px;
+    background-color: white;
+}
+
+body.dark{
+    background-color: rgb(205, 204, 204);
+}
+
+body.dark .navbar{
+    background-color: rgb(31, 33, 33);
+}
+
+body.dark .card{
+    background-color: rgb(96, 96, 96);
+}
+body.dark .avaliacao{
+    background-color: rgb(96, 96, 96);
+}
+
+body.dark .catalogo__titulo{
+    color: black;
+}
+
+body.dark .avaliacoes__titulo{
+    color: black;
+}
+
+body.dark .tema{
+    color: black;
 }
