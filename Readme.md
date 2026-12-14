@@ -1,5 +1,9 @@
 # Contribuições individuais:
     Data 11/12: Integrantes: Jefte 
-                O que foi feio: Adição dos arquivos, incluindo resgate da página e componentes utilizados no projeto anterior.
+                O que foi feito: Adição dos arquivos, incluindo resgate da página e componentes utilizados no projeto anterior.
     Data 11/12: Integrantes: Isabela 
-                O que foi feio: Adição de tema branco com JavaScript.
+                O que foi feito: Adição de tema branco com JavaScript.
+    Data 14/12: Integrantes: Ércules
+                O que foi feito:
+                - Implementação de foco visível em botões;
+                - Layout adaptado à tela menores (conteúdo de IA: a Inteligência Artificial foi consultada para auxiliar em dúvidas relacionadas a forma correta de se utilizar as @media queries).
