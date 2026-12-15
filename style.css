@@ -70,7 +70,7 @@ header{
     width: 100%;
     text-align: center;
 }
-.caixa{
+.caixava{
     display: grid;
     grid-template-columns: repeat(2,1fr);
     gap: 5vh;
@@ -86,13 +86,13 @@ header{
     font-weight: bold;
     padding: 0.7vh;
 }
-.badge--picante{
+.badge--lamen{
     background-color: rgb(203, 65, 65);
 }
-.badge--frutosmar{
+.badge--udon{
     background-color: rgb(65, 143, 203);
 }
-.badge--caldo{
+.badge--yasisoba{
     background-color: rgb(203, 134, 65);
 }
 /* AVATAR */
