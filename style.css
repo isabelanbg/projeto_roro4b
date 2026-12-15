@@ -22,15 +22,6 @@ input:focus-visible{
     outline-offset: 4px;
 }
 
-/* CAIXA */
-
-.caixa{
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 3vh;
-    padding: 2vh;
-}
-
 /* NAVBAR */
 .navbar{
     display: flex;
@@ -89,10 +80,11 @@ header{
     width: 100%;
     text-align: center;
 }
-.caixava{
+.caixa{
     display: grid;
-    grid-template-columns: repeat(2,1fr);
-    gap: 5vh;
+    grid-template-columns: repeat(3,1fr);
+    gap: 3vh;
+    padding: 2vh;
 }
 
 /* BADGE */
@@ -106,20 +98,14 @@ header{
     font-weight: bold;
     padding: 0.7vh;
 }
-.badge--lamen{
+.badge--picante{
     background-color: rgb(203, 65, 65);
 }
-.badge--udon{
+.badge--frutosmar{
     background-color: rgb(65, 143, 203);
 }
-.badge--yasisoba{
+.badge--caldo{
     background-color: rgb(203, 134, 65);
-}
-
-/* FORMULARIO DE PESQUISA */
-
-.form-busca{
-    color: rgb(119, 9, 9);
 }
 
 /* AVATAR */
@@ -136,7 +122,7 @@ header{
 /* CARD */
 .card{
     text-align: center;
-    margin: 0;
+    margin: 2px;
     padding: 2vh;
     border-radius: 2vh;
     background-color: rgb(27, 28, 29);
@@ -163,7 +149,7 @@ header{
     width: 100%;
     height: 220px;
     object-fit: cover;
-    border-radius: 1vh;
+    border: 10px;
 }
 /* BUTTON */
 .btn{
@@ -195,21 +181,34 @@ header{
     text-align: center;
 }
 .avaliacoes__titulo{
-    margin: 3vh;
+    margin: 2vh;
 }
 .avaliacao{
     border-radius: 2vh;
     height: 100%;
     padding: 5vh;
     background-color: rgb(33, 33, 33);
+    position: relative;
+    left: 20vh;
+    margin-left: 20px;
 }
 .avaliacao__nome{
     font-weight: bolder;
     font-size: 4vh;
+    padding-top: 2vh;
 }
 .avaliacao__texto{
-    text-align: left;
+    text-align: center;
     font-size: 2.5vh;
+    padding-top: 2vh;
+}
+
+.caixa_clientes{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    width: 140vh;
+    height: 65vh;
+    gap: 2vh;
 }
 
 /* FORM */

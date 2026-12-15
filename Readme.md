@@ -1,6 +1,7 @@
 # Contribuições individuais:
     Data 11/12: Integrantes: Jefte 
                 O que foi feito: Adição dos arquivos, incluindo resgate da página e componentes utilizados no projeto anterior.
+
     Data 11/12: Integrantes: Isabela 
                 O que foi feito: Adição de tema branco com JavaScript.
 
@@ -14,3 +15,7 @@
                 - Inicialização do array;
                 - Criação dos registro dos pratos (conteúdo de IA: a IA foi utilizada para compreender o que um array e como fazer um.)
 
+    Data 15/12: Integrantes: Isabela
+                O que foi feito:
+                - Finalização do array;
+                - Organização da área de avaliação e também a organização do código novamente, pois houve conflito no repositorio.
