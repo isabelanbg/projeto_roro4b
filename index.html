@@ -22,30 +22,31 @@
             <header>
                 <section class="hero">
                     <h1 class="hero__titulo">NÃO PERCA TEMPO, RESERVE UMA MESA <em>AGORA!</em></h1>
-                    <p class="hero__texto">Venha experimentar nossa culinária japonesa tradicional! Com cozinheiros Japoneses.</p>
-                </section>
-
-                <section class="form_pesquisa">
-                    <form id="form-busca" class="form-busca">
-                    <input type="text" id="pesquisa" placeholder="Pesquisar prato">
-                    <button type="submit">Pesquisar</button>
-                </form>
+                    <p class="hero__texto">Venha experimentar nossa culinária japonesa tradicional! Com cozinheiros japoneses.</p>
                 </section>
 
             </header>
                 
             <main>
                 <section class="catalogo">
-                    <h1 class="catalogo__titulo">CARDÁPIO DE MASSAS</h1>
+                    <h1 class="catalogo__titulo" id="catalogo__titulo" hidden >CARDÁPIO DE MASSAS</h1>
+                    <button class="btn catalogo__btn" id="catalogo__btn">EXIBIR CARDÁPIO DE MASSAS</button>
+
+                    <section class="pesquisa" id="pesquisa" hidden>
+                        <form id="form--pesquisa" class="form--pesquisa">
+                        <input type="text" id="form__input--pesquisa" class="form__input--pesquisa" placeholder="Pesquisar prato">
+                        <button class="btn" type="submit">Pesquisar</button>
+                    </form>
+
+                </section>
                 </section>
 
                 <section class="avaliacoes">
                         <div class="caixa" id="cardapio"></div>
                         <h1 class="avaliacoes__titulo">AVALIAÇÕES</h1>
                         <div class="caixa_clientes">
-                            <article class="avaliacao">
-                                
 
+                            <article class="avaliacao">
                                 <img src="https://uploads.onecompiler.io/43qyrtjtk/1791580404258/romero.jpg" alt="" class="avatar avatar--destaque">
                                 <h4 class="avaliacao__nome">Romerito C.</h4>
                                 <p class="avaliacao__texto">★★★★★</p>
@@ -58,6 +59,7 @@
                                 <p class="avaliacao__texto">★★★★☆</p>
                                 <p class="avaliacao__texto">Yakisoba de camarão perfeito e maravilhoso!! Arrasaram.</p>
                             </article>
+
                         </div>
                         <button class="btn btn--secundario">Escrever avaliação</button>
                 </section>

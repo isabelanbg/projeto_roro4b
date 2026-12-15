@@ -34,6 +34,7 @@ input:focus-visible{
     max-height: 17%;
     padding-right: 5vh;
     border-bottom: 0.3vh solid white;
+    z-index: 2;
 }
 
 .navbar__logo{
@@ -54,6 +55,34 @@ input:focus-visible{
     font-weight: bold;
 }
 
+/* PESQUISA */
+.pesquisa{
+    margin-left: 10vh;
+    z-index: 1;
+}
+.form--pesquisa{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 17vh;
+    text-align: center;
+}
+.form__input--pesquisa{
+    color: black;
+    border-radius: 0.5vh;
+    height: 5vh;
+    margin: 1vh;
+    width: 29vh;
+}
+.form__input--pesquisa.erro {
+    border: 0.2vh solid red;
+}
+.form__input--pesquisa::placeholder{
+    color: black;
+}
+.form__input--pesquisa.erro::placeholder {
+    color: red;
+}
 /* HERO */
 header{
     display: flex;
@@ -76,8 +105,12 @@ header{
 }
 
 /* CATALOGO */
+.catalogo{
+    display: flex;
+}
 .catalogo__titulo{
-    width: 100%;
+    position: relative;
+    left: 37.5%;
     text-align: center;
 }
 .caixa{
@@ -91,7 +124,7 @@ header{
 .badge{
     position: relative;
     right: -39%;
-    top: -6%;
+    top: -100%;
     border-radius: 0.6vh;
     background-color: white;
     color: black;
@@ -131,7 +164,7 @@ header{
 }
 .card__titulo{
     font-weight: bolder;
-    font-size: 2.5vh;
+    font-size: 3vh;
 }
 .card__texto{
     text-align: justify;
@@ -160,6 +193,7 @@ header{
     cursor: pointer;
     transition: 0.5s;
     border-radius: 1vh;
+    height: 5.5vh;
 }
 .btn:hover,
 .btn:focus-visible{
@@ -176,6 +210,18 @@ header{
     margin: 4vh;
 }
 
+.catalogo__btn{
+    margin-left: 94vh;
+    z-index: 1;
+    align-self: center;
+}
+.catalogo__btn--esconder{
+    position: relative;
+    left: 6vh;
+    z-index: 1;
+    margin-left: 2vh;
+    margin-right: 3vh;
+}
 /* AVALIAÇÃO */
 .avaliacoes{
     text-align: center;
@@ -189,8 +235,8 @@ header{
     padding: 5vh;
     background-color: rgb(33, 33, 33);
     position: relative;
-    left: 20vh;
-    margin-left: 20px;
+    left: 39vh;
+    margin-left: 1.5vh;
 }
 .avaliacao__nome{
     font-weight: bolder;
@@ -309,9 +355,8 @@ body.dark .avaliacoes__titulo{
     color: black;
 }
 
-/* =========================
-   RESPONSIVIDADE - TABLETS
-   ========================= */
+
+/* RESPONSIVIDADE - TABLETS */
 @media (max-width: 1024px){
     .navbar{
         flex-wrap: wrap;
@@ -389,9 +434,8 @@ body.dark .avaliacoes__titulo{
     }
 }
 
-/* =========================
-   RESPONSIVIDADE - CELULARES
-   ========================= */
+
+/* RESPONSIVIDADE - CELULARES */
 @media (max-width: 768px){
     .navbar{
         position: static; /* evita que o menu ocupe grande parte da tela ao rolar */
