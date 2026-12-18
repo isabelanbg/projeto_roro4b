@@ -3,10 +3,10 @@ TOKYO – Restaurante Japonês
 Turma: 1M 2°Ano
 
 Integrantes: 
-Allan de Oliveira Silva
-Isabela Nóbrega Rocha 
-Ércules Orlando Moreira Sales
-Jefte Vitor Dantas Silva 
+- Allan de Oliveira Silva
+- Isabela Nóbrega Rocha
+- Ércules Orlando Moreira Sales
+- Jefte Vitor Dantas Silva 
 
 1. Sobre o projeto
 
