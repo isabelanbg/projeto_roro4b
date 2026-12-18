@@ -1,5 +1,13 @@
 TOKYO – Restaurante Japonês
 
+Turma: 1M 2°Ano
+
+Integrantes: 
+Allan de Oliveira Silva
+Isabela Nóbrega Rocha 
+Ércules Orlando Moreira Sales
+Jefte Vitor Dantas Silva 
+
 1. Sobre o projeto
 
 O TOKYO é uma interface de um restaurante japonês, desenvolvida com o objetivo de apresentar os pratos disponíveis, permitir que os usuários consultem o cardápio e tenham acesso a outras informações do restaurante.
